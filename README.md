@@ -2,155 +2,192 @@
 
 ## 📌 Project Overview
 
-The **E-Commerce Sales Analytics Dashboard** is an end-to-end data analytics project built using **Microsoft Excel, MySQL, and Power BI**.
+The **E-Commerce Sales Analytics Dashboard** is an end-to-end data analytics project developed using Microsoft Excel, MySQL, and Power BI.
 
-The project analyzes 5,000 e-commerce sales records to identify sales trends, customer purchasing behaviour, product category performance, regional revenue, payment preferences, delivery performance, and customer satisfaction.
+This project analyzes 5,000 e-commerce sales records to understand sales performance, customer purchasing behaviour, product category performance, regional revenue, payment preferences, delivery performance, and customer satisfaction.
 
-The objective is to transform raw sales data into meaningful business insights through data cleaning, SQL analysis, and interactive Power BI dashboards.
+The project follows an end-to-end analytics workflow, starting with data cleaning in Excel, followed by SQL-based data analysis in MySQL, and interactive dashboard development in Power BI.
 
 ## 🛠️ Tools & Technologies
 
 - **Microsoft Excel** – Data Cleaning and Preprocessing
-- **MySQL** – SQL Data Analysis
-- **Power BI** – Dashboard Development and Data Visualization
-- **DAX** – Measures and KPI Calculations
+- **MySQL** – SQL Queries and Data Analysis
+- **Power BI** – Interactive Dashboard Development
+- **DAX** – KPI Calculations and Measures
 - **Power Query** – Data Transformation
 
 ## 📂 Dataset Information
 
-- Total Records: 5,000 Rows
-- Main Table: `sales`
-- Dataset Type: E-Commerce Sales Transaction Data
+- **Total Records:** 5,000 Rows
+- **Main Table:** `sales`
+- **Dataset Type:** E-Commerce Sales Transaction Data
 
-### Key Columns
+### Dataset Columns
 
-`order_id`, `order_date`, `customer_id`, `product_category`, `region`, `quantity`, `unit_price`, `discount`, `payment_method`, `delivery_days`, `customer_rating`, `revenue`
+| Column Name | Description |
+|---|---|
+| order_id | Unique Order Identifier |
+| order_date | Order Date |
+| customer_id | Customer Identifier |
+| product_category | Product Category |
+| region | Sales Region |
+| quantity | Quantity Sold |
+| unit_price | Product Selling Price |
+| discount | Discount Percentage |
+| payment_method | Payment Method |
+| delivery_days | Delivery Duration |
+| customer_rating | Customer Rating |
+| revenue | Revenue Generated |
 
 ## 🔄 Project Workflow
 
 ### 1. Data Cleaning – Microsoft Excel
 
-- Imported and reviewed the raw dataset.
+- Imported and explored the raw e-commerce dataset.
 - Checked data quality and consistency.
-- Cleaned and formatted the data.
-- Prepared the cleaned dataset for SQL analysis and Power BI visualization.
+- Cleaned and formatted the dataset.
+- Handled data preparation for further analysis.
+- Prepared the cleaned dataset for MySQL and Power BI.
 
 ### 2. SQL Analysis – MySQL
 
-Performed business analysis using SQL queries, aggregate functions, GROUP BY, ORDER BY, CASE statements, subqueries, and CTEs.
+Performed SQL-based business analysis using aggregate functions, GROUP BY, ORDER BY, CASE statements, subqueries, and Common Table Expressions (CTEs).
 
-**Analysis includes:**
+**Key SQL Analysis:**
 
-- Total Revenue, Total Orders, Total Quantity, Total Customers and Average Order Value.
-- Monthly and Yearly Revenue Trends.
-- Top Product Categories by Revenue.
-- Category-wise Sales Performance.
-- Highest and Lowest Revenue-generating Months.
-- Regional Sales Performance.
-- Product Category Performance Across Regions.
-- Category-wise Revenue Contribution.
-- Average Selling Price and Discount Analysis.
-- Top 10 Customers by Revenue.
-- One-Time and Repeat Customer Analysis.
-- Customer-wise Revenue and Order Analysis.
-- Payment Method Performance.
-- Discount vs Revenue Analysis.
-- Delivery Days vs Revenue and Customer Ratings.
-- Customer Ratings vs Revenue Analysis.
+1. Calculate Total Revenue, Total Orders, Total Quantity Sold, Total Customers and Average Order Value.
+2. Analyze Monthly and Yearly Revenue Trends.
+3. Identify Top 5 Product Categories Based on Revenue.
+4. Calculate Category-wise Orders, Revenue, Quantity and AOV.
+5. Identify Highest and Lowest Revenue-generating Months.
+6. Identify Top-performing Regions Based on Revenue and Order Volume.
+7. Compare Product Category Performance Across Regions.
+8. Calculate Each Category's Percentage Contribution to Total Revenue.
+9. Analyze Average Selling Price and Average Discount Across Categories.
+10. Identify Top 10 Customers Based on Total Revenue.
+11. Segment Customers into One-Time and Repeat Customers.
+12. Calculate Customer-wise Orders, Revenue and AOV.
+13. Analyze Revenue and Order Distribution by Payment Method.
+14. Analyze the Relationship Between Discount, Delivery Days, Customer Ratings and Revenue.
 
-### 3. Dashboard Development – Power BI
+### 3. Power BI – Dashboard Development
 
-Developed three interactive dashboard pages to analyze business performance.
+Developed three interactive dashboard pages to visualize key business metrics and generate meaningful insights.
 
-## 📊 Dashboard Screenshots
+# 📊 Power BI Dashboard Screenshots
 
-### Dashboard 1 – Sales Overview
+## Dashboard 1 – Sales Overview
 
-![Sales Overview](Screenshots/Dashboard_1_Sales_Overview.png)
+![E-Commerce Sales Overview](Sales_Overview.png)
 
-**Key Insights:**
+**Key Performance Indicators:**
 - Total Orders: 5,000
-- Total Revenue: 5.11M
 - Average Order Value: 1.02K
 - Total Customers: 989
 - Total Quantity: 20K
-- Revenue Trends and Payment Method Analysis.
-- Regional and Category-wise Revenue Analysis.
+- Total Revenue: 5.11M
 
-### Dashboard 2 – Category & Regional Analysis
+**Visualizations:**
+- Orders by Payment Method
+- Revenue by Region
+- Monthly and Yearly Revenue Trends
+- Revenue by Product Category
+- Date Filter
+- Region Filter
+- Product Category Filter
 
-![Category and Regional Analysis](Screenshots/Dashboard_2_Category_Regional_Analysis.png)
+## Dashboard 2 – Category & Regional Analysis
 
-**Key Insights:**
-- Category-wise Revenue and Quantity Sold.
-- Regional Revenue Comparison.
-- Average Selling Price by Category.
-- Average Discount Analysis.
-- Category Performance Across Different Regions.
+![E-Commerce Category and Regional Analysis](Category_Regional_Analysis.png)
 
-### Dashboard 3 – Customer & Delivery Analysis
+**Visualizations:**
+- Category-wise Revenue and Quantity Sold
+- Revenue Comparison Across Regions
+- Average Selling Price by Product Category
+- Average Discount by Product Category
+- Regional Revenue Performance
+- Category-wise Revenue Distribution
+- Region and Product Category Slicers
 
-![Customer and Delivery Analysis](Screenshots/Dashboard_3_Customer_Delivery_Analysis.png)
+## Dashboard 3 – Customer & Delivery Analysis
 
-**Key Insights:**
-- Customer-wise Revenue Analysis.
-- Customer Order Count Analysis.
-- Average Delivery Days by Region.
-- Average Customer Rating by Region.
-- Discount vs Revenue Analysis.
-- Customer Rating and Delivery Performance.
+![E-Commerce Customer and Delivery Analysis](Customer_Delivery_Analysis.png)
+
+**Visualizations:**
+- Customer-wise Revenue Analysis
+- Customer Order Count
+- Average Delivery Days by Region
+- Average Customer Rating by Region
+- Discount vs Revenue Analysis
+- Customer Rating and Revenue Analysis
+- Customer-level Sales Details
+- Payment Method and Customer Rating Filters
 
 ## 📈 Key Business Insights
 
-- Electronics generated the highest revenue of approximately 1.83M.
-- Clothing generated approximately 1.53M in revenue.
-- West was the highest revenue-generating region with approximately 1.35M.
-- Card was the most frequently used payment method in the payment analysis.
-- Customer-level analysis helps identify high-value customers.
-- Delivery and customer rating analysis provides insights into customer experience.
+- **Electronics** generated the highest revenue of approximately 1.83M.
+- **Clothing** ranked second, generating approximately 1.53M.
+- **West Region** generated the highest regional revenue of approximately 1.35M.
+- **Card Payment** recorded the highest order count among payment methods.
+- Customer-level analysis helps identify high-value customers based on revenue.
+- Delivery performance analysis helps compare average delivery days across regions.
+- Discount and customer rating analysis provides additional insights into sales performance and customer experience.
 
-## 📁 Project Structure
+## 📊 Overall Dashboard Metrics
+
+| KPI | Value |
+|---|---:|
+| Total Orders | 5,000 |
+| Total Revenue | 5.11M |
+| Average Order Value | 1.02K |
+| Total Customers | 989 |
+| Total Quantity Sold | 20K |
+| Average Customer Rating | 2.97 |
+
+## 📁 Repository Structure
 
 ```text
 E-Commerce-Sales-Analytics/
 │
 ├── README.md
 │
-├── Data/
-│   └── Cleaned_E_Commerce_Sales_Data.xlsx
+├── sales_data.csv
 │
-├── SQL/
-│   └── E_Commerce_Sales_Analytics.sql
+├── E_Commerce_Sales_Analytics.sql
 │
-├── PowerBI/
-│   └── E_Commerce_Sales_Analytics_Dashboard.pbix
+├── E_Commerce_Sales_Analytics.pbix
 │
-└── Screenshots/
-    ├── Dashboard_1_Sales_Overview.png
-    ├── Dashboard_2_Category_Regional_Analysis.png
-    └── Dashboard_3_Customer_Delivery_Analysis.png
+├── Sales_Overview.png
+│
+├── Category_Regional_Analysis.png
+│
+└── Customer_Delivery_Analysis.png
 ```
 
 ## 🎯 Skills Demonstrated
 
 - Data Cleaning and Preprocessing
-- SQL Query Writing and Data Analysis
-- Business Intelligence
+- Microsoft Excel
+- MySQL and SQL Query Writing
+- Data Aggregation and Analysis
 - Power BI Dashboard Development
 - DAX and KPI Calculations
 - Data Visualization
-- Customer Behaviour Analysis
 - Sales and Revenue Analysis
-- Business Insights Generation
+- Customer Behaviour Analysis
+- Regional Performance Analysis
+- Business Intelligence
 
 ## 📝 Conclusion
 
-This project demonstrates an end-to-end data analytics workflow, starting with data cleaning in Microsoft Excel, followed by SQL-based business analysis in MySQL, and interactive dashboard development in Power BI.
+This project demonstrates an end-to-end data analytics workflow using Microsoft Excel, MySQL, and Power BI.
 
-It showcases the ability to work with real-world analytical concepts and convert raw e-commerce sales data into meaningful business insights to support data-driven decision-making.
+By combining data cleaning, SQL-based analysis, and interactive dashboard development, the project transforms raw e-commerce transaction data into meaningful business insights.
+
+The dashboards provide a clear understanding of sales trends, customer behaviour, product category performance, regional revenue, payment preferences, and delivery performance to support data-driven business decisions.
 
 ---
 
 **Project Name:** E-Commerce Sales Analytics Dashboard
 
-**Tools:** Excel | MySQL | Power BI | DAX | Power Query
+**Technologies:** Microsoft Excel | MySQL | Power BI | DAX | Power Query
